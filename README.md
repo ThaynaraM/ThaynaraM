@@ -69,7 +69,7 @@ Venho de Engenharia de Produção — o que significa que gosto de número, de h
 
 | Projeto | Problema que resolve | Stack | Links |
 |---|---|---|---|
-| **[Calculadora de Macramê](https://github.com/ThaynaraM/macrame-calculadora)** | Quem faz macramê compra fio no chute — sobra material ou falta no meio da peça. A calculadora estima o consumo antes da compra. | `HTML · CSS · JS` | [Demo]((https://thaynaram.github.io/macrame-calculadora/)) · [PRD](https://github.com/ThaynaraM/macrame-calculadora/blob/main/PRD.md) · [Repo](https://github.com/ThaynaraM/macrame-calculadora) |
+| **[Calculadora de Macramê](https://github.com/ThaynaraM/macrame-calculadora)** | Quem faz macramê compra fio no chute — sobra material ou falta no meio da peça. A calculadora estima o consumo antes da compra. | `HTML · CSS · JS` | [[Demo](https://thaynaram.github.io/macrame-calculadora/) · [PRD](https://github.com/ThaynaraM/macrame-calculadora/blob/main/PRD.md) · [Repo](https://github.com/ThaynaraM/macrame-calculadora)  |
 | **[Leitura Hospitalar](https://github.com/ThaynaraM/leitura-hospitalar)** | Voluntários de contação de histórias escolhem os livros de cabeça a partir do censo do dia, com pouco tempo e acervo limitado. A ferramenta sugere a seleção por quarto. | `Next.js · TypeScript` | [Demo](LINK_DEPLOY) · [Repo](https://github.com/ThaynaraM/leitura-hospitalar) |
 
 
