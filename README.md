@@ -27,7 +27,7 @@ Na minha experiência mais recente, trabalhei com **checkout, pós-compra e otim
 Venho de Engenharia de Produção — o que significa que gosto de número, de hipótese testável e de entender o sistema por trás do problema. Hoje uso ferramentas de IA para construir protótipos funcionais e validar ideias **antes** de ocupar tempo de engenharia. Este perfil é onde esses experimentos moram.
 
 - 🔭 Atualmente: PM voluntária no **Espelho Público**
-- 🌱 Aprofundando: prototipagem com IA, discovery técnico e fundamentos de desenvolvimento
+- 🛠️ Entusiasta de **vibe coding** — construo protótipos funcionais com IA (Claude) para validar hipóteses antes de ocupar tempo de engenharia
 - 💬 Fale comigo sobre: discovery, experimentação, métricas de conversão e retenção
 - 📍 São Paulo, Brasil
 
@@ -59,12 +59,11 @@ Venho de Engenharia de Produção — o que significa que gosto de número, de h
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Miro](https://img.shields.io/badge/Miro-FFD02F?style=flat-square&logo=miro&logoColor=black)
 
-**IA e Prototipagem**
+**IA e Vibe Coding**
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vibe coding](https://img.shields.io/badge/Vibe_coding-2E4A72?style=flat-square)
+![Prototipagem com IA](https://img.shields.io/badge/Prototipagem_com_IA-2E4A72?style=flat-square)
 
 ---
 
