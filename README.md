@@ -74,17 +74,7 @@ Venho de Engenharia de Produção — o que significa que gosto de número, de h
 | Projeto | Problema que resolve | Stack | Links |
 |---|---|---|---|
 | **[Calculadora de Macramê](https://github.com/ThaynaraM/macrame-calculadora)** | Quem faz macramê compra fio no chute — sobra material ou falta no meio da peça. A calculadora estima o consumo antes da compra. | `HTML · CSS · JS` | [Demo](https://thaynaram.github.io/macrame-calculadora/) · [PRD](https://github.com/ThaynaraM/macrame-calculadora/blob/main/PRD.md) · [Repo](https://github.com/ThaynaraM/macrame-calculadora) |
-| **[Leitura Hospitalar](https://github.com/ThaynaraM/leitura-hospitalar)** | Voluntários de contação de histórias escolhem os livros de cabeça a partir do censo do dia, com pouco tempo e acervo limitado. A ferramenta sugere a seleção por quarto. | `Next.js · TypeScript` | [Ver telas](https://github.com/ThaynaraM/leitura-hospitalar#como-é) · [Repo](https://github.com/ThaynaraM/leitura-hospitalar) |
-
-<p align="center">
-  <a href="https://github.com/ThaynaraM/leitura-hospitalar">
-    <img src="https://raw.githubusercontent.com/ThaynaraM/leitura-hospitalar/main/docs/catalogo.png" alt="Leitura Hospitalar — catálogo de livros com filtros e aviso de conteúdo sensível" width="300">
-  </a>
-</p>
-
-<p align="center">
-  <sub><b>Leitura Hospitalar</b> — filtro por faixa etária, tema e aviso de conteúdo sensível.</sub>
-</p>
+| **[Escolha de Livros](https://github.com/ThaynaraM/escolha-de-livros)** | Voluntários de contação de histórias em hospital escolhem os livros de cabeça a partir do censo do dia, com pouco tempo e acervo limitado. A ferramenta filtra o acervo por faixa etária, tema e hospital. | `HTML · CSS · JS · Supabase` | [Demo](https://thaynaram.github.io/escolha-de-livros/) · [Repo](https://github.com/ThaynaraM/escolha-de-livros) |
 
 ---
 
