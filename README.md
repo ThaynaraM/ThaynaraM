@@ -1,7 +1,7 @@
 <h1 align="center">Thaynara Mozart</h1>
 
 <p align="center">
-  <b>Senior Product Manager</b> · Checkout, Pós-compra &amp; E-commerce · LATAM
+  <b>Senior Product Manager</b> 
 </p>
 
 <p align="center">
@@ -139,16 +139,12 @@ Venho de Engenharia de Produção — o que significa que gosto de número, de h
 
 | | | |
 |---|---|---|
-| **Mulheres de Produto** | Lidera MDP: Curso de Liderança | *cursando* |
+| **Mulheres de Produto** | Lidera MDP: Curso de Liderança | 2026 |
 | **Fundação Getulio Vargas** | Pós em Liderança e Inovação | 2023–2024 |
 | **PM3** | Product Management | 2020–2021 |
 | **Universidade São Judas Tadeu** | Engenharia de Produção | 2013–2017 |
 
----
 
-### 🌎 Idiomas
-
-`Português` nativo · `Espanhol` intermediário · `Inglês` intermediário
 
 ---
 
